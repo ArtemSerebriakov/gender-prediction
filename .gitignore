@@ -1,0 +1,14 @@
+# Python environment
+.venv/
+__pycache__/
+
+# Dataset (downloaded by download_dataset.py, ~800 MB)
+data/
+
+# Jupyter / model training artifacts
+.ipynb_checkpoints/
+catboost_info/
+
+# Scratch and OS files
+.tmp/
+.DS_Store
